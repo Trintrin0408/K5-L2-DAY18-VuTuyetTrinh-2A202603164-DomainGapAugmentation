@@ -1,0 +1,14 @@
+{
+  "note": "Từ thu1 bật lật ngang để đo riêng tác động của augmentation đơn giản lên AP50 thật.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
